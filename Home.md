@@ -6,10 +6,12 @@ This repository will contain code for ingesting data from a variety of external 
 
 ## Architecture
 
-See [DipperArchitecture]
+See [DipperArchitecture](DipperArchitecture)
 
-## Data Description
+## Data Description and Provenance
 
 We will produce ttl conformant with https://github.com/joejimbo/HCLSDatasetDescriptions
+
+Requirements: dipper should contain an API that makes it easier to generate an RDF model for the accompanying void file
 
 ## Diffs
