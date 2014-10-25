@@ -6,7 +6,7 @@ This repository will contain code for ingesting data from a variety of external 
 
 ## Architecture
 
-See DipperArchitecture
+See [DipperArchitecture]
 
 ## Data Description
 
