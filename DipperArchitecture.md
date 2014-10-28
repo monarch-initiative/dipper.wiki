@@ -19,3 +19,13 @@ When the ingester is done, it can call "dump()" in the base class which will wri
 Each module will also contain convenience methods such as "addPhenotypeAssociation" to avoid code duplication.
 
 We probably want to avoid creating an all-encompassing object model, but it may be useful to have a small number of cross-domain data modeling classes, e.g. a class for 'evidence'. If we go too far this route we should examine reusing the same OM in the main server code (which would obviously be hindered by one being python the other js). But this should probably not be necessary. The ingester should be kept as simple as possible. TB Discussed.
+
+## Views
+
+See
+ http://www.slideshare.net/andreas_schultz/data-translation-with-sparql-11
+for one strategy
+
+The basic idea is to keep the basic translation to ttl v simple, and use the expressive power and declarativity of sparql to make derived graphs (views)
+
+Cypher is also a possibility here
