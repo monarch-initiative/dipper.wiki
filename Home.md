@@ -8,6 +8,10 @@ This repository will contain code for ingesting data from a variety of external 
 
 See [DipperArchitecture](DipperArchitecture)
 
+## Best Practice
+
+See [BestPractice](BestPractice)
+
 ## Data Description and Provenance
 
 We will produce ttl conformant with https://github.com/joejimbo/HCLSDatasetDescriptions
