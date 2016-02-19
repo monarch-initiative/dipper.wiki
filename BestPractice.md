@@ -1,6 +1,7 @@
 # General
 
-Always re-use existing APIs if they exist! No need to write our own in most cases
+Always re-use existing APIs if they exist! No need to write our own in most cases.
+While remaining mindful of the dependencies we are committing to.
 
 # Formats
 
@@ -17,6 +18,9 @@ TODO: investigate best lib to use
 One possibility is to use xslt but in my experience this leads to scalability issues, and a programmatic approach is usually best
 
 Slurp all into memory vs SAX-type approach?
+
+i.e.  
+http://pythonhosted.org/generateDS/
 
 ## JSON
 
