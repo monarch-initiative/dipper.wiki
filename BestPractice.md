@@ -28,4 +28,4 @@ We want to avoid writing our own ORMs. We must first ask - if the SQL db is wide
 
 ## Scraping
 
-See Beuriful Soup. Also if already ingested into DISCO continue with disco2turtle rout for now
+See Beautiful Soup. Also if already ingested into DISCO continue with disco2turtle rout for now
