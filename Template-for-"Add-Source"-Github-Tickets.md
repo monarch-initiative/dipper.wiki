@@ -1,7 +1,8 @@
 **Instructions:**  
-1. Copy markdown version of the text below the break, and use as template to seed new "Add Source" tickets.    
-2. Fill out Source Information section as possible.  
-3. As they are generated, check off the Dipper Modeling and QA Artifacts from the list below.  
+1. Copy markdown version of the text below the break (click green 'Edit'button to see markdown text)  
+2. Paste text as template into a new "Add Source" ticket.    
+3. Fill out Source Information section as possible.  
+4. As they are generated, check off the Dipper Modeling and QA Artifacts from the list below.  
 
 ---------------------------
 
