@@ -18,7 +18,7 @@ As detailed below, data source descriptions, ingest status, and ingest-related a
 
 **When a brand new source is first identified as target for ingest:**
 
-1. Create an "Add Source" Github ticket using the [template here](https://github.com/monarch-initiative/dipper/wiki/Template-for-%22Add-Source%22-Github-Tickets) as a guide.
+1. Create an "Add Source" Github ticket using the [template and instructions here](https://github.com/monarch-initiative/dipper/wiki/Template-for-%22Add-Source%22-Github-Tickets) as a guide.
 2. Add the new source to the [Monarch Ingest Dashboard](https://docs.google.com/spreadsheets/d/1V228YQ2JFJl9Hjwv5UXkyZpLy3JJbGC8Xz_WgqPUeXM/edit#gid=707993175) worksheet.
 
 **When ingest work begins:**
