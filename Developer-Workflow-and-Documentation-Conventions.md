@@ -20,7 +20,7 @@ The following types of artifacts can be generated for a given source as it is ex
  - _**Python Notebooks:**_  Notebook set up for programmatic exploration of source data to be consumed by Dipper
 
 **Data Modeling and Transformation Artifacts**
- -  _**Developer Cmaps:**_   Standardized but non-computable diagrams that describe the target data model for each source, and may include transform specifications for nodes and edges in the target graph.
+ -  _**Developer Cmaps:**_   Standardized diagrams that specify a target data model for a particular source, along with informal transform specifications for mapping source data to the target model.
  -  _**Term Translation Tables**_:  Text documents that hold all source-to-target concept and IRI mappings used to convert data for a given source.
 
 **Data QA and Testing Artifacts**
