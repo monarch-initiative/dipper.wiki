@@ -6,7 +6,7 @@
   
 An example of a ticket that uses this template is [here](https://github.com/monarch-initiative/dipper/issues/445).
 
----
+----------------------
 
 **Source Name:** 
   
