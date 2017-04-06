@@ -5,7 +5,7 @@ Below is an early proposal outlining best practices for how data source ingests 
 ### I. Overview
 As detailed below, data source descriptions, ingest status, and ingest-related artifacts will live in one of the following locations:
 
-1. **[Github Ingest Tickets](https://github.com/monarch-initiative/dipper/wiki/Developer-Workflow-and-Documentation-Conventions#iii-template-for-add-source-github-tickets)**: An "Add Source" ticket tagged with the `ADD-SOURCE` label describes each initial source ingest, hosts high-level discussion, and links to key artifacts (e.g. "[Add Source: RGD GAF Files](https://github.com/monarch-initiative/dipper/issues/400)"). As needed, a separate 'update source' ticket, tagged with an `UPDATE_SOURCE` label, will describe and track subsequent refactoring or extensions after initial ingest ticket is closed.  
+1. **[Github Ingest Tickets](https://github.com/monarch-initiative/dipper/wiki/Developer-Workflow-and-Documentation-Conventions#iii-template-for-add-source-github-tickets)**: An "Add Source" ticket tagged with the `ADD-SOURCE` label describes each initial source ingest, hosts high-level discussion, and links to key artifacts (e.g. "[Add Source: CIViC](https://github.com/monarch-initiative/dipper/issues/445)", Template available here). As needed, a separate 'update source' ticket, tagged with an `UPDATE_SOURCE` label, will describe and track subsequent refactoring or extensions after initial ingest ticket is closed.  
 2. **[Monarch Ingest Dashboard](https://docs.google.com/spreadsheets/d/1V228YQ2JFJl9Hjwv5UXkyZpLy3JJbGC8Xz_WgqPUeXM/edit#gid=707993175)**: A central spreadsheet tracks source ingest status and priority (currently a Google Spreadsheet).
 3. **[Ingest Artifact Folders](https://github.com/monarch-initiative/dipper/tree/master/docs)**: A single folder for each source to store artifacts related to data exploration, modeling, and QA generated during the ingest process.
 4. **[Data QA Logs](https://drive.google.com/drive/u/0/folders/0ByKzIoedGeqJVHlxY0x5QXRVT0U)**:  A single doc per source logs more granular developer discussions and QA notes throughout a source ingest (currently Google docs - but proposal to move to a Github ticket) 
@@ -39,7 +39,7 @@ The following types of artifacts can be generated for a given source as it is ex
 
 **When a new source is identified as an ingest target:**
 
-1. Create a 'new source' Github ticket and tag with the `ADD_SOURCE` label. This ticket should describe the nature of the source data, the specific subset that will be targeted for ingest, the utility of the data in Monarch, its download/access location, and any available source documentation.
+1. Create an "Add Source" Github ticket and tag with the `ADD_SOURCE` label. This ticket should describe the nature of the source data, the specific subset that will be targeted for ingest, the utility of the data in Monarch, its download/access location, and any available source documentation (e.g. "[Add Source: CIViC](https://github.com/monarch-initiative/dipper/issues/445)").
 2. Add the new source to the [Monarch Ingest Dashboard](https://docs.google.com/spreadsheets/d/1V228YQ2JFJl9Hjwv5UXkyZpLy3JJbGC8Xz_WgqPUeXM/edit#gid=707993175) worksheet.
 
 **When ingest work begins:**
