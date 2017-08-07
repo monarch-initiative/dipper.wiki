@@ -20,8 +20,8 @@ The following types of artifacts can be generated for a given source as it is ex
  - _**Python Notebooks:**_  Notebook set up for programmatic exploration of source data to be consumed by Dipper
 
 **Data Modeling and Transformation Artifacts**
- -  _**Developer Cmaps:**_   Standardized diagrams that specify a target data model for a particular source, along with informal transform specifications for mapping source data to the target model.
- -  _**Term Translation Tables**_:  Text documents that hold all source-to-target concept and IRI mappings used to convert data for a given source.
+ -  _**Developer Cmaps:**_   Standardized diagrams that specify a target data model for a particular source, along with informal transform specifications for mapping source data to the target model. e.g. [here](https://github.com/monarch-initiative/ingest-artifacts/blob/master/sources/ClinVar/Initial%20ingest/ClinvarXML_20170207.cmap).
+ -  _**Term Translation Tables**_:  Text documents that hold all source-to-target concept and IRI mappings used to convert data for a given source.  e.g. [here](https://github.com/monarch-initiative/dipper/blob/3c903f6a26b6217b28dd65b772f30c3cc69d39e6/translationtable/clinvarxml_alpha.tt)
 
 **Data QA and Testing Artifacts**
  - _**Dipper test.ttl files:**_  A slim version of each transformed data set that holds selected subset of records for QA and testing purposes.
