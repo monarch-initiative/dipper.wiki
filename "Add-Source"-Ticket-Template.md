@@ -20,7 +20,7 @@ An example of a ticket that uses this template is [here](https://github.com/mona
      
 **Additional Notes:**
     
-**Ingest/QA Artifacts:** Docs generated during this ingest can be found in the ingest-artifacts repo [**here**](https://github.com/monarch-initiative/ingest-artifacts/tree/master/sources),  with the exception of the **Dipper QA Log** which lives [**here**](https://drive.google.com/drive/u/0/folders/0ByKzIoedGeqJVHlxY0x5QXRVT0U).    
-Prioritization and status of this and other sources can be tracked on the **Ingest Dashboard** [**here**](https://docs.google.com/spreadsheets/d/1V228YQ2JFJl9Hjwv5UXkyZpLy3JJbGC8Xz_WgqPUeXM/edit#gid=707993175).
+----------------------
+_**Ingest/QA Artifacts:** Docs generated during this ingest can be found in the ingest-artifacts repo [**here**](https://github.com/monarch-initiative/ingest-artifacts/tree/master/sources),  with the exception of the **Dipper QA Log** which lives [**here**](https://drive.google.com/drive/u/0/folders/0ByKzIoedGeqJVHlxY0x5QXRVT0U). Prioritization and status of this and other sources can be tracked on the **Ingest Dashboard** [**here**](https://docs.google.com/spreadsheets/d/1V228YQ2JFJl9Hjwv5UXkyZpLy3JJbGC8Xz_WgqPUeXM/edit#gid=707993175)._
 
 
