@@ -7,7 +7,7 @@ As detailed below, data source descriptions, ingest status, and ingest-related a
 
 1. **[Github Ingest Tickets](https://github.com/monarch-initiative/dipper/wiki/Developer-Workflow-and-Documentation-Conventions#iii-template-for-add-source-github-tickets)**: An "Add Source" ticket tagged with the `ADD-SOURCE` label describes each initial source ingest, hosts high-level discussion, and links to key artifacts (e.g. "[Add Source: CIViC](https://github.com/monarch-initiative/dipper/issues/445)", Template available here). As needed, a separate 'update source' ticket, tagged with an `UPDATE_SOURCE` label, will describe and track subsequent refactoring or extensions after initial ingest ticket is closed.  
 2. **[Monarch Ingest Dashboard](https://docs.google.com/spreadsheets/d/1V228YQ2JFJl9Hjwv5UXkyZpLy3JJbGC8Xz_WgqPUeXM/edit#gid=707993175)**: A central spreadsheet tracks source ingest status and priority (currently a Google Spreadsheet).
-3. **[Ingest Artifact Folders](https://github.com/monarch-initiative/dipper/tree/master/docs)**: A single folder for each source to store artifacts related to data exploration, modeling, and QA generated during the ingest process.
+3. **[Ingest Artifact Folders](https://github.com/monarch-initiative/ingest-artifacts/tree/master/sources)**: A single folder for each source to store artifacts related to data exploration, modeling, and QA generated during the ingest process.
 4. **[Data QA Logs](https://drive.google.com/drive/u/0/folders/0ByKzIoedGeqJVHlxY0x5QXRVT0U)**:  A single doc per source logs more granular developer discussions and QA notes throughout a source ingest (currently Google docs - but proposal to move to a Github ticket) 
 
 --------------------------
