@@ -3,7 +3,7 @@ This document describes guidelines and best practices for how data source ingest
 
 **When a new source is identified as an ingest target:**
 
-1. Create an "Add Source" Github ticket and tag with the `ADD_SOURCE` label. This ticket should describe the nature of the source data, the specific subset that will be targeted for ingest, the utility of the data in Monarch, its download/access location, and any available source documentation (e.g. "[Add Source: CIViC](https://github.com/monarch-initiative/dipper/issues/445)").
+1. Create an "Add Source" Github ticket and tag with the `ADD_SOURCE` label (e.g. this [CIViC ingest ticket](https://github.com/monarch-initiative/dipper/issues/445) ticket). You can use [this template](https://github.com/monarch-initiative/dipper/wiki/%22Add-Source%22-Ticket-Template) to seed new ingest tickets.
 2. Add the new source to the [Monarch Ingest Dashboard](https://docs.google.com/spreadsheets/d/1V228YQ2JFJl9Hjwv5UXkyZpLy3JJbGC8Xz_WgqPUeXM/edit#gid=707993175) worksheet.
 
 **When ingest work begins:**
