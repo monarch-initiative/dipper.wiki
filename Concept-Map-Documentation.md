@@ -10,13 +10,13 @@ The data model for each Dipper source is currently defined and documented in con
 * **Allow ontologists/data modelers to rapidly prototype data models and share them with dipper developers/coders**  
     * Uses a compact syntax for specifying rdf that makes models easier to visualize and understand
 		
-* **Provides a target data model specification for a given source**
+* **Provide a target data model specification for a given source**
     * The cmaps do this using one or more exemplar records, for which they fully specify the rdf output desired from dipper (rather than a formal schema)
     * The cmap graphical notation we developed can be viewed as a graphical rdf serialization, as its defined notation and  syntax allow complete specification of the rdf representation for a given record
     * If there is heterogeneity across records from the source (e.g. variability in structure/content), multiple examples are provided to account for spectrum of variation.
     * The cmap notations also indicate what data should be derived from the ingested source, vs data that should come from existing ontologies/data already in SciGraph (e.g. labels of class iris used to indicate type of instances in the data are shown in cmaps for human understanding, but 'commented out' so coders know not to pull class labels from the source)
 	
-* **Optionally provides an informal 'transform specification' for a given source**
+* **Optionally provide an informal 'transform specification' for a given source**
     * In addition to their informal target model specification function, cmaps also provide informal transform specifications that describe how to translate source data (jcsv, xml, json, etc) to the desired target rdf model
     * This is currently provided in structured 'annotations' on each node in the cmap, that provide the following types of information:
          * **Node/Literal:** node IRI  (or Literal text) to which the annotation is linked
@@ -27,11 +27,11 @@ The data model for each Dipper source is currently defined and documented in con
         * **IRI Type:**  The source and rules for determining the rdf:type of the entity represented by the IRI  (can be CONSTANT or VARIABLE and depend on somme value in the data)
         * **Notes:** additional issues or considerations
 	
-* **Provides a gold standard for unit tests to validate dipper output for a given source (in progress)**
+* **Provide a 'gold standard' for unit tests to validate dipper output for a given source (in progress)**
     * Tim and Matt are developing a script to convert the cmap to ttl for the diagrammed exemplar record, using the text-based export format for cmaps.  
     * This ttl can be passed to a sparql query and used as a unit test to QA generated data (i.e. to check if dipper output contains exact triples specified in the cmap diagram)
 
-* **Provides persistent graphical documentation**
+* **Provide persistent graphical documentation**
     * Useful for developers and users to understand what we pull from each data source, and how it is structured.
     * e.g. monarch developers writing sparql to index data
     * e.g. external developers users querying via cypher or sparql endpoints, etc
