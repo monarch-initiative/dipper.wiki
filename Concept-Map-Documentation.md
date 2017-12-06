@@ -1,4 +1,4 @@
-The data model for each Dipper source is currently defined and documented in concept maps. These cmaps diagrammatically represent the rdf to be generated for one or more exemplar records in the source data.  While the data ingested for each source is different, each source-specific target model conforms to a single global target model that defines terms and patterns for structuring Monarch data.  This is illustrated below.
+The data model for each Dipper source is currently defined and documented in concept maps (cmaps). These cmaps diagrammatically represent the rdf to be generated for one or more exemplar records in the source data.  While the data ingested for each source is different, each source-specific target model conforms to a global target model that defines terms and patterns for structuring Monarch data.  This is illustrated below.
 
 ![](https://github.com/monarch-initiative/dipper/blob/master/docs/BioWeave_Sem_Integration_Figure_2016-12-14a.png)
 **Figure 1: Semantic data modeling and integration.** (A) Community Ontologies are used in (B) Global Target Models that cover common ontological types and data patterns. Each ingested dataset conforms to a (C) Source-Specific Target Model representing a subset of the global model. (D) Source Data and Models inform target models spanning diverse formats and access mechanisms. (E) Transform Code specifies and executes data transformations needed to lift selected data from the source model into the target. (F) Transformed Data populates the source-specific target model with instance data and gets loaded into the (G) Target Data Store with data from other sources, where it is synced through merging of duplicates and linking to related instances in the larger dataset.
@@ -7,7 +7,7 @@ The data model for each Dipper source is currently defined and documented in con
 
 ### The Dipper cmaps provide the following utility in our ingest pipeline:
  
-* **Allow ontologists/data modelers to rapidly prototype data models and share them with dipper developers/coders**  
+* **Allow ontologists/data modelers to rapidly prototype and evaluate data models, and share them with dipper developers**  
     * Uses a compact syntax for specifying rdf that makes models easier to visualize and understand
 		
 * **Provide a target data model specification for a given source**
