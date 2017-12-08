@@ -5,6 +5,8 @@ The figure below illustrates the base graphical notation and syntax, and provide
     
 ![](https://github.com/monarch-initiative/ingest-artifacts/blob/master/docs/12-8-17%20Dipper%20cmap%20notation%20figure.jpg)
 
+----------------
+
 ### Utility of Concept Maps in the Dipper Pipeline
  
 1. **Allow ontologists/data modelers to rapidly prototype and evaluate data models, and share them with dipper developers**  
