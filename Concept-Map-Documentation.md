@@ -28,7 +28,7 @@ The data model for each Dipper source is currently defined and documented in con
 	
 4. **Provide a 'gold standard' for unit tests to validate dipper output for a given source (in progress)**
     * We are developing a script to convert the cmap to ttl for the diagrammed exemplar record, using the text-based export format for cmaps. 
-    * For example, see the SGD cmap and ttl files [here](https://github.com/monarch-initiative/ingest-artifacts/tree/master/sources/SGD). 
+    * For example, see the SGD cmap and derived ttl files [here](https://github.com/monarch-initiative/ingest-artifacts/tree/master/sources/SGD). 
     * This ttl can be passed to a sparql query and used as a unit test to QA generated data (i.e. to check if dipper output contains exact triples specified in the cmap diagram)
 
 
